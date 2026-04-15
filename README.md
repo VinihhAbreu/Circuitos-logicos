@@ -153,6 +153,7 @@ Etapas realizadas:
 	2.	Tabela de transição
 	3.	Diagrama de estados
 
+As simulações foram realizadas utilizando o Logisim, permitindo validar o funcionamento dos circuitos desenvolvidos.
 
 Ferramentas Utilizadas
 	•	Logisim
